@@ -1,6 +1,5 @@
 import java.time.LocalDate;
 
-
 public class Jogo {
     String titulo;
     String plataforma;
